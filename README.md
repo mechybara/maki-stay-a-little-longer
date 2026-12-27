@@ -1,4 +1,4 @@
-# maki-what-she-kept
+# maki-stay-a-little-longer
 
 Static site for the Mechydyne story “Maki — Stay a little longer.”
 
