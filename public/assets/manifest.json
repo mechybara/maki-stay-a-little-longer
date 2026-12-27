@@ -1,0 +1,72 @@
+[
+  {
+    "file": "dinner-480.webp",
+    "source": "0.png",
+    "width": 480,
+    "height": 853,
+    "bytes": 52742
+  },
+  {
+    "file": "dinner-960.webp",
+    "source": "0.png",
+    "width": 864,
+    "height": 1536,
+    "bytes": 123522
+  },
+  {
+    "file": "invitation-480.webp",
+    "source": "2.png",
+    "width": 480,
+    "height": 853,
+    "bytes": 28536
+  },
+  {
+    "file": "invitation-960.webp",
+    "source": "2.png",
+    "width": 864,
+    "height": 1536,
+    "bytes": 65050
+  },
+  {
+    "file": "recognition-480.webp",
+    "source": "1.png",
+    "width": 480,
+    "height": 853,
+    "bytes": 30252
+  },
+  {
+    "file": "recognition-960.webp",
+    "source": "1.png",
+    "width": 941,
+    "height": 1672,
+    "bytes": 74650
+  },
+  {
+    "file": "aftermath-480.webp",
+    "source": "3.png",
+    "width": 480,
+    "height": 853,
+    "bytes": 54762
+  },
+  {
+    "file": "aftermath-960.webp",
+    "source": "3.png",
+    "width": 864,
+    "height": 1536,
+    "bytes": 120840
+  },
+  {
+    "file": "profile-1024.webp",
+    "source": "maki bio.png",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 252734
+  },
+  {
+    "file": "engineering-1672.webp",
+    "source": "Maki Teardown.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 297012
+  }
+]

@@ -1,1 +1,5 @@
 # maki-what-she-kept
+
+Static site for the Mechydyne story “Maki — What she kept.”
+
+Site files live in `public/`. Netlify publishes that directory (`netlify.toml`); there is no build step.
